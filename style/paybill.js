@@ -38,8 +38,5 @@ document.getElementById("btn-pay").addEventListener("click", function () {
     newelament.innerHTML = `<h1>Pay Bill successfull Acount No: ${payBillAcountNumber} to ${payAmount} taka date: ${new Date()}</h1>`;
 
     container.appendChild(newelament);
-    // newelament.innerHTML = `Pay Bill successfull Acount No: ${payBillAcountNumber} to ${payAmount} taka date: ${new Date()}`,
-
-    // console.log(newelament);
   }
 });
